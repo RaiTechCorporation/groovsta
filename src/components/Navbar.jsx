@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
-import { Search, Plus, Home, Compass, User, Bell, MessageSquare, Info } from 'lucide-react';
+import { Search, Plus, Home, Compass, User, Bell, MessageSquare, Info, Zap } from 'lucide-react';
 import logo from '../assets/groovsta_logo/logo-dark.png';
 import favicon from '../assets/groovsta_logo/favicon.png';
 
@@ -59,6 +59,20 @@ const Navbar = () => {
         >
           <Info size={18} className="text-current" />
           <span>About</span>
+        </NavLink>
+
+        <NavLink 
+          to="/waitlist" 
+          className={({ isActive }) => 
+            `transition-all flex items-center gap-2 text-sm font-semibold uppercase tracking-widest ${
+              isActive 
+                ? "text-transparent bg-clip-text bg-gradient-to-r from-[#8b5cf6] via-[#ec4899] to-[#f97316] drop-shadow-[0_0_4px_rgba(236,72,153,0.4)]" 
+                : "text-white/70 drop-shadow-[0_0_4px_rgba(255,255,255,0.4)] hover:text-white hover:drop-shadow-[0_0_12px_rgba(255,255,255,0.9)]"
+            }`
+          }
+        >
+          <Zap size={18} className="text-current" />
+          <span>Waitlist</span>
         </NavLink>
       </div>
 

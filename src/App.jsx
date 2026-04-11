@@ -7,6 +7,7 @@ import Feed from './routes/pages/Feed';
 import Upload from './routes/pages/Upload';
 import Profile from './routes/pages/Profile';
 import Explore from './routes/pages/Explore';
+import Waitlist from './routes/pages/Waitlist';
 
 function App() {
   return (
@@ -20,6 +21,7 @@ function App() {
           <Route path="/explore" element={<Explore />} />
           <Route path="/upload" element={<Upload />} />
           <Route path="/profile" element={<Profile />} />
+          <Route path="/waitlist" element={<Waitlist />} />
         </Routes>
       </div>
     </Router>

@@ -88,11 +88,11 @@ const Landing = () => {
               Start Watching
             </button>
             <button 
-              onClick={() => navigate('/upload')}
-              className="px-8 py-4 bg-gray-900 text-white font-bold text-lg rounded-full border border-gray-700 hover:border-pink-500 hover:text-pink-500 transition-all flex items-center gap-2"
+              onClick={() => navigate('/waitlist')}
+              className="px-8 py-4 bg-gray-900 text-white font-bold text-lg rounded-full border border-gray-700 hover:border-purple-500 hover:text-purple-500 transition-all flex items-center gap-2"
             >
-              <Upload size={20} />
-              Upload Your First Video
+              <Zap size={20} />
+              Join Waitlist
             </button>
           </motion.div>
         </div>
@@ -318,10 +318,10 @@ const Landing = () => {
             </p>
             <div className="flex flex-col sm:flex-row justify-center gap-6">
               <button 
-                onClick={() => navigate('/upload')}
-                className="px-12 py-5 bg-white text-black font-black text-xl rounded-2xl hover:bg-pink-500 hover:text-white transition-all shadow-2xl shadow-white/5"
+                onClick={() => navigate('/waitlist')}
+                className="px-12 py-5 bg-white text-black font-black text-xl rounded-2xl hover:bg-purple-500 hover:text-white transition-all shadow-2xl shadow-white/5"
               >
-                GET STARTED
+                JOIN THE WAITLIST
               </button>
               <button 
                 onClick={() => navigate('/feed')}
@@ -360,6 +360,7 @@ const Landing = () => {
             <ul className="space-y-4 text-gray-500">
               <li><Link to="/feed" className="hover:text-pink-500 transition-colors">Feed</Link></li>
               <li><Link to="/explore" className="hover:text-pink-500 transition-colors">Explore</Link></li>
+              <li><Link to="/waitlist" className="hover:text-purple-500 transition-colors">Waitlist</Link></li>
               <li><Link to="/upload" className="hover:text-pink-500 transition-colors">Upload</Link></li>
               <li><Link to="/profile" className="hover:text-pink-500 transition-colors">Creator Program</Link></li>
             </ul>
