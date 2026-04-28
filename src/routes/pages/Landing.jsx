@@ -122,19 +122,19 @@ const Landing = () => {
         <div className="container mx-auto px-6">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
             <div>
-              <h3 className="text-4xl font-black mb-1">50M+</h3>
-              <p className="text-gray-500 uppercase text-xs tracking-widest font-bold">Active Users</p>
+              <h3 className="text-4xl font-black mb-1">1M+</h3>
+              <p className="text-gray-500 uppercase text-xs tracking-widest font-bold">Registered User</p>
             </div>
             <div>
-              <h3 className="text-4xl font-black mb-1">200K+</h3>
+              <h3 className="text-4xl font-black mb-1">10K+</h3>
               <p className="text-gray-500 uppercase text-xs tracking-widest font-bold">Daily Uploads</p>
             </div>
             <div>
-              <h3 className="text-4xl font-black mb-1">15B+</h3>
+              <h3 className="text-4xl font-black mb-1">1M+</h3>
               <p className="text-gray-500 uppercase text-xs tracking-widest font-bold">Views Monthly</p>
             </div>
             <div>
-              <h3 className="text-4xl font-black mb-1">120+</h3>
+              <h3 className="text-4xl font-black mb-1">100+</h3>
               <p className="text-gray-500 uppercase text-xs tracking-widest font-bold">Countries</p>
             </div>
           </div>
